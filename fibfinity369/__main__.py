@@ -1,0 +1,17 @@
+import argparse
+from pathlib import Path
+from . import __version__, evidence
+def main():
+    parser=argparse.ArgumentParser(prog="python -m fibfinity369")
+    parser.add_argument("--version",action="version",version=__version__)
+    sub=parser.add_subparsers(dest="command",required=True)
+    sub.add_parser("validate").add_argument("claim",type=Path)
+    args=parser.parse_args()
+    try:
+        result=evidence.read(args.claim)
+    except (OSError,ValueError) as exc:
+        print(evidence.canonical({"error":str(exc),"authority":"none"}).decode())
+        return 2
+    print(evidence.canonical(result).decode())
+    return 0
+if __name__=="__main__": raise SystemExit(main())

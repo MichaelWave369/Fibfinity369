@@ -1,0 +1,2 @@
+# The frozen owner-supplied Markdown contains intentional hard breaks.
+/docs/mission/CONTROLLING.md whitespace=-blank-at-eol -text
