@@ -1,0 +1,122 @@
+{
+  "schema": "fibfinity369.rung-fixture-receipts.v1",
+  "rung": "R06",
+  "classification": "bounded_exact_computation",
+  "oracle": "independent explicit array arithmetic and scalar recurrence observation",
+  "reference": {
+    "commit": "86b8844136c84a321ddad206a66f8fbc944fc5eb",
+    "notes_blob": "94f1151c409e331bc88221d77a6bb243a13021c1",
+    "tests_blob": "bc3508ef173b9b54ae88d0c459e0809a2a135dc4"
+  },
+  "fixtures": {
+    "B09": {
+      "node_sizes": [
+        1,
+        3,
+        6,
+        9
+      ],
+      "max_depth": 3,
+      "sum": 6,
+      "sequential": [
+        4,
+        1,
+        1
+      ],
+      "reverse_edge_order": [
+        9,
+        -1,
+        -2
+      ],
+      "synchronous": [
+        4,
+        4,
+        -2
+      ],
+      "lossy_collision": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          3
+        ]
+      ]
+    },
+    "C01": {
+      "states": [
+        [
+          2,
+          3
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "single_view": [
+        3,
+        3
+      ],
+      "paired_views": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          9
+        ]
+      ],
+      "known_q_signed_pairs": 81,
+      "wrong_identity": "inconsistent_or_affine",
+      "wrong_full_rank_fitted_state": [
+        1,
+        3
+      ]
+    },
+    "C02": {
+      "duplicate_rank": 1,
+      "duplicate_nullity": 1,
+      "affine_rank": 2,
+      "affine_nullity": 1,
+      "origin": [
+        "4",
+        "1/2",
+        "0"
+      ]
+    },
+    "C03": {
+      "coarse_class_sizes": [
+        2,
+        2
+      ],
+      "duplicate_class_sizes": [
+        2,
+        2
+      ],
+      "paired_class_sizes": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "C04": {
+      "observes_only_visible_coordinate": "congruent_on_fixture",
+      "exposes_hidden_coordinate": "counterexample"
+    },
+    "C05": {
+      "shared_det": 1,
+      "shared_trace": 2,
+      "rank_of_matrix_minus_identity": [
+        0,
+        1
+      ],
+      "similar": false
+    }
+  }
+}
