@@ -30,6 +30,17 @@ jobs:
           python -m compileall -q fibfinity369
           python -m fibfinity369 --help
           python -m unittest discover -s tests -v
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903
+        with:
+          node-version: '22.22.1'
+          package-manager-cache: false
+      - name: Test and build Observatory
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm --prefix site ci --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
+          npm --prefix site test
+          npm --prefix site run build
   formal:
     runs-on: ubuntu-24.04
     timeout-minutes: 14

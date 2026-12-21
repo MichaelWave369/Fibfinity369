@@ -1,0 +1,17 @@
+{
+  "evidence/c08-lean-audit.json": "c59a3d98bfffbc691a84c5173633557f258eca106780078bfc3971426cde69ec",
+  "formal/Audit.lean": "3e04639d0e0cf7ef1e7860a5b55c76ffaad29e49b9d6d8550edf0814cdd466d1",
+  "formal/CoreEvidence.lean": "2852b2f83d4fbb58c5802cc83e241106e8bf91e84c111c91427e18b2ad43af02",
+  "formal/FibInfinityProofs.lean": "decb0fb6d5d00464d7f3957e0b4d8a0c92c5c8bdd220eca176298a66a48c2998",
+  "formal/FibSeedInterpolation.lean": "7fb7e3bf0fd57a39d6d854968f2db3532182958a6339d003bf6baa998607ce23",
+  "formal/FibSeedRational.lean": "61dcc2aa8132ca5d710fd5c6717ce6fc6825043282bd0d210e30ff83e3b1a18d",
+  "formal/FibTensorAxes.lean": "86f4d309812487fdd0c5607d52144d55a0fb5b9d6f6fa773656bb86c9d1ec152",
+  "formal/Kernel.lean": "7de38ed23a3cea516e051a3fb005bf811084ce68c3632161919064ab29eac93c",
+  "formal/MathlibKernel.lean": "19da913cdfe5354d30825f1156eda9f634e6be58fa814115b9b24e2027e540b3",
+  "formal/ScopeExtended.lean": "5ee31689091537f80ec710c9080a579e4db22cc2fce09441e52422bee3c414ad",
+  "formal/ScopeIndependent.lean": "e43e01d8233af9404d40922efab8ec74db27d4ff8056b26b964715043c880a0c",
+  "formal/Signed.lean": "4e0dc6a682a2ffb8563fc9fea8eafe4255d61d83fbcc3efef8fba5ceb9d7482f",
+  "formal/audit-obligations.json": "988d3e5d6524f97f43bce3517b928a7f1c89dc20c7559bd58886774092b6a0b7",
+  "formal/lake-manifest.json": "d9eadaf0fc1b8a2906bc359b4294970bd87d33f79fab2af78af71d9276d8f881",
+  "formal/lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+}

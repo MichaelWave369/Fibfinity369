@@ -1,2 +1,6 @@
 # The frozen owner-supplied Markdown contains intentional hard breaks.
 /docs/mission/CONTROLLING.md whitespace=-blank-at-eol -text
+
+# Preserve byte-pinned formal sources and machine receipts across checkouts.
+/formal/** text eol=lf
+/evidence/** text eol=lf
