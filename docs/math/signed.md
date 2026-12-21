@@ -1,0 +1,3 @@
+# Signed line
+
+The exact signed recurrence has three separate computation paths: iterative inverse steps, independent matrix exponentiation with the integer inverse, and doubling with sign adjustment. A01–A05 runnable via `python -m fibfinity369 scalar-report`. A05 shows squared Euclidean length 1→2 while the determinant is −1 in one step. Signed powers check composition and Cassini, but finite comparison is not a theorem gate. The 4096 boundary exposes roughly 2,843 output bits rather than assuming logarithmic machine cost. Seed width 256 and trace length 512 protect output. No float in the exact line.
