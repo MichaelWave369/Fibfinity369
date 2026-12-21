@@ -1,0 +1,163 @@
+{
+  "schema": "fibfinity369.mission.v1",
+  "directive_sha256": "322510b52110a290e7861dbd7a5af7a7b60ba90a9761df0ae67aa1eb0fd33f01",
+  "baseline": "2d465e5027e32da077b795a991fcec236f898f74",
+  "license": "MIT",
+  "rungs": [
+    {
+      "rung": "R00",
+      "prerequisite": null,
+      "tests": [],
+      "gate": "Controlling directive §5 R00",
+      "state": "LOCAL_CANDIDATE"
+    },
+    {
+      "rung": "R01",
+      "prerequisite": "R00",
+      "tests": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05"
+      ],
+      "gate": "Controlling directive §5 R01",
+      "state": "PLANNED"
+    },
+    {
+      "rung": "R02",
+      "prerequisite": "R01",
+      "tests": [
+        "A06",
+        "A07",
+        "A08",
+        "A09"
+      ],
+      "gate": "Controlling directive §5 R02",
+      "state": "PLANNED"
+    },
+    {
+      "rung": "R03",
+      "prerequisite": "R02",
+      "tests": [
+        "B01",
+        "B02",
+        "B03",
+        "B08"
+      ],
+      "gate": "Controlling directive §5 R03",
+      "state": "PLANNED"
+    },
+    {
+      "rung": "R04",
+      "prerequisite": "R03",
+      "tests": [
+        "B04",
+        "B05"
+      ],
+      "gate": "Controlling directive §5 R04",
+      "state": "PLANNED"
+    },
+    {
+      "rung": "R05",
+      "prerequisite": "R04",
+      "tests": [
+        "B06",
+        "B07"
+      ],
+      "gate": "Controlling directive §5 R05",
+      "state": "PLANNED"
+    },
+    {
+      "rung": "R06",
+      "prerequisite": "R05",
+      "tests": [
+        "B09",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05"
+      ],
+      "gate": "Controlling directive §5 R06",
+      "state": "PLANNED"
+    },
+    {
+      "rung": "R07",
+      "prerequisite": "R06",
+      "tests": [
+        "C06"
+      ],
+      "gate": "Controlling directive §5 R07",
+      "state": "PLANNED"
+    },
+    {
+      "rung": "R08",
+      "prerequisite": "R07",
+      "tests": [
+        "C07",
+        "C08"
+      ],
+      "gate": "Controlling directive §5 R08",
+      "state": "PLANNED"
+    },
+    {
+      "rung": "R09",
+      "prerequisite": "R08",
+      "tests": [],
+      "gate": "Controlling directive §5 R09",
+      "state": "PLANNED"
+    },
+    {
+      "rung": "R10",
+      "prerequisite": "R09",
+      "tests": [
+        "C09"
+      ],
+      "gate": "Controlling directive §5 R10",
+      "state": "PLANNED"
+    }
+  ],
+  "experiment_register": {
+    "A01": "Signed Fibonacci recurrence on n=−100…100 plus larger seeded indices; iterative/matrix/fast-doubling exact agreement.",
+    "A02": "Negafibonacci sign, including even/odd and zero; explicit F(−6)=−8, F(−5)=5, F(0)=0, F(6)=8.",
+    "A03": "Inverse and identity, composition with mixed signed exponents, exact round trips on arbitrary seed states.",
+    "A04": "Cassini and addition formula on signed pairs; independent oracle and formal obligation.",
+    "A05": "Determinant parity, eigenvalue signs and integer exact determinant; counterexample showing no length preservation.",
+    "A06": "Generalized recurrence Fibonacci/Lucas/Pell/Jacobsthal and singular b=0. Domain/refusal matrix over integers/rationals/modular ring.",
+    "A07": "Modular permutation versus transient control; cycle detection with bounded finite state space and budget.",
+    "A08": "Integer-to-rational embedding preserves allowed arithmetic; inverse unavailable over Z for b=2 but available over Q.",
+    "A09": "Fibonacci-word grammar as a separate finite object: e.g. A→AB, B→A, seed A; verify length F(k+2), counts, order distinction and exact relation to recurrence without conflating types.",
+    "B01": "2D product field all four signed quadrants, zeros and each axis recurrence.",
+    "B02": "2D index-sum field, diagonal collisions and concrete inequality with product (P(1,1)=1, D(1,1)=1 but P(2,2)=1, D(2,2)=3).",
+    "B03": "Arbitrary 2D seed square and 3D seed cube; validate basis interpolation and compare independent iterative boundary extension.",
+    "B04": "d=1,2,3,6,9 tensor-axis action; dense small-d oracle, factored large-d sampler; axis order and axis permutation.",
+    "B05": "Independent commuting paths and closed loop identity; include signed directions and random cancellation.",
+    "B06": "Q/R exact order witness and nontrivial loop; inverse path restores original state.",
+    "B07": "Coupled stencil Delannoy fixture and signed-weight cancellation; refuse unspecified boundaries.",
+    "B08": "Diagonal step recurrence with stride two, and axes-versus-diagonal false standard recurrence witness.",
+    "B09": "Recursive pocket coupling and fold/unfold with explicit residuals; order dependence and information-loss controls.",
+    "C01": "Single versus paired time observation for Φ11 state, explicit collision and recovery.",
+    "C02": "Matrix observations common kernel/rank/nullity, duplicate sensors and exact nonunique reconstruction.",
+    "C03": "Partition refinement and quotient-vs-full-state distinction on finite explicit sets.",
+    "C04": "Congruence under suitable recursive constructor; deliberately exposing invisible coordinate refutes unconditional claim.",
+    "C05": "Feature invariants insufficient: integer matrices I and [[1,1],[0,1]] have same determinant, trace and characteristic polynomial but are not similar; supply witness.",
+    "C06": "Complex branch agreement on integer samples, divergence at half index, recurrence residual and precision sweep.",
+    "C07": "Equivalent exact representations: iterative, matrix, fast doubling, seed hypercube; reject false relationship and domain mismatch.",
+    "C08": "PhiLemma supported polynomial fixture and exact replay; Lean statement challenge plus intentional bad proof / unauthorized assumption refusal.",
+    "C09": "Full end-to-end offline experiment, replay from fresh checkout and observatory import; tampered content, stale digest and excessive budget rejection."
+  },
+  "formal": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10"
+  ],
+  "authority": "none"
+}

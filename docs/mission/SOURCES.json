@@ -1,0 +1,70 @@
+[
+  {
+    "name": "PhiInfinitum",
+    "sha": "86b8844136c84a321ddad206a66f8fbc944fc5eb",
+    "path": "docs/research/phi11-bidirectional-geometry.md",
+    "status": "inspected public file",
+    "claimed_compatibility": "none"
+  },
+  {
+    "name": "Altermath",
+    "sha": "9506ff78dec6e14b5006039b87cc34aba33d0bc9",
+    "path": "README.md",
+    "status": "inspected public file",
+    "claimed_compatibility": "none"
+  },
+  {
+    "name": "PhiLemma",
+    "sha": "548a55cd24540b4b7741bd5e245c0e9b9923367d",
+    "path": "README.md",
+    "status": "inspected public file",
+    "claimed_compatibility": "none"
+  },
+  {
+    "name": "PhiGenesis",
+    "sha": "0ea4c24a3b0961fccf7d38cf2d8445e24df391bc",
+    "path": "README.md",
+    "status": "inspected public file",
+    "claimed_compatibility": "none"
+  },
+  {
+    "name": "PhiEquivalence",
+    "sha": "616e7675bf27bad38de5dfffe596c50f3b11d003",
+    "path": "README.md",
+    "status": "unavailable",
+    "claimed_compatibility": "none"
+  },
+  {
+    "name": "PhiField",
+    "sha": "c1d8d453c7cb3ae65fbcc2bed1236cc83dc69e90",
+    "path": "README.md",
+    "status": "inspected public file",
+    "claimed_compatibility": "none"
+  },
+  {
+    "name": "SuperPhiVessel",
+    "sha": "74368e67fe59faecf42d1b9b6d752e9623981e10",
+    "path": "README.md",
+    "status": "inspected public file",
+    "claimed_compatibility": "none"
+  },
+  {
+    "name": "PhiMadaPrime",
+    "sha": "c1fac41bdc6a3813e4da1bd86f7a0b3b1b92aef8",
+    "path": "README.md",
+    "status": "inspected public file",
+    "claimed_compatibility": "none"
+  },
+  {
+    "name": "PhiStream",
+    "sha": "3dbffe98092bb17843c6ed3d4ff6b129c71a7436",
+    "path": "README.md",
+    "status": "inspected public file",
+    "claimed_compatibility": "none"
+  },
+  {
+    "name": "Guardian",
+    "status": "unavailable",
+    "claimed_compatibility": "none"
+  }
+]

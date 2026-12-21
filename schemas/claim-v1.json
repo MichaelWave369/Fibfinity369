@@ -1,0 +1,44 @@
+{
+  "type": "object",
+  "required": [
+    "schema",
+    "claim_id",
+    "statement",
+    "evidence_class",
+    "limitations",
+    "authority"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "fibfinity369.claim.v1"
+    },
+    "claim_id": {
+      "type": "string",
+      "pattern": "^[ABCF][0-9]{2}$"
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4000
+    },
+    "evidence_class": {
+      "enum": [
+        "PROPOSED",
+        "UNRESOLVED",
+        "BLOCKED"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "string",
+        "maxLength": 500
+      }
+    },
+    "authority": {
+      "const": "none"
+    }
+  }
+}
