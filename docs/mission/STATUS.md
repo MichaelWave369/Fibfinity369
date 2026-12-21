@@ -5,3 +5,5 @@ Target MIT-only main began at 2d465e5027e32da077b795a991fcec236f898f74. No open 
 R00 initial local gate: Python passed; whitespace audit detected existing hard breaks in the verbatim directive. Narrow Git attribute retains the exact owner-supplied bytes while preserving standard whitespace checks on all implementation files.
 
 - R00 [PR #1](https://github.com/MichaelWave369/Fibfinity369/pull/1), candidate `45fb85b8d978e5a91d9c6bbe3692d0f42276f5fd`, merged `82d9ff385dfcaf480d60952ab3ba511da3e942fa`, 3 local Python tests, [exact-head Linux/Windows PR CI](https://github.com/MichaelWave369/Fibfinity369/actions/runs/50704170666). Scope/data preflight only; no proof promoted.
+
+- R01 [PR #2](https://github.com/MichaelWave369/Fibfinity369/pull/2), candidate `adf50ef6259363112c1d5971e66347e4c671f209`, merged `1da558483382f75dd3e91fa25d81b6f418781f1a`, 7 local Python tests, [exact-head Linux/Windows PR CI](https://github.com/MichaelWave369/Fibfinity369/actions/runs/50704294440). A01–A05: 206 signed three-path cases, 201 Cassini and 1,681 signed addition checks.
