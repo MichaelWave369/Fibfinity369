@@ -99,14 +99,14 @@
         "C08"
       ],
       "gate": "Controlling directive §5 R08",
-      "state": "LOCAL_CANDIDATE"
+      "state": "MERGED"
     },
     {
       "rung": "R09",
       "prerequisite": "R08",
       "tests": [],
       "gate": "Controlling directive §5 R09",
-      "state": "PLANNED"
+      "state": "LOCAL_CANDIDATE"
     },
     {
       "rung": "R10",
