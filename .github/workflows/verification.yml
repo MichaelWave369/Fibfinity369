@@ -41,6 +41,8 @@ jobs:
           npm --prefix site ci --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org
           npm --prefix site test
           npm --prefix site run build
+          python -m fibfinity369.experiment_suite verify evidence/experiment-suite-v1.json
+          python -m fibfinity369.experiment_suite inspect-c09
   formal:
     runs-on: ubuntu-24.04
     timeout-minutes: 14
