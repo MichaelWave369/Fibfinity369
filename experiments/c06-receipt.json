@@ -1,0 +1,370 @@
+{
+  "evidence_class": "sampled_numeric_only",
+  "half_index_branch_delta": "0.7031551685082858569741145",
+  "mutations_refused": [
+    "positive_root_substitution",
+    "unsigned_negative_index"
+  ],
+  "negative_fixture": {
+    "imag": null,
+    "magnitude": null,
+    "phase": null,
+    "real": null,
+    "reason": "coordinates require bounded decimal text, Decimal or int",
+    "status": "unavailable"
+  },
+  "oracle_version": "1.3.0",
+  "precision_sweep": [
+    {
+      "comparisons": {
+        "complex": 30,
+        "integer": 55,
+        "magnitude": 30,
+        "near_zero_absolute": 5,
+        "phase_conditioned": 25,
+        "real_variant": 5,
+        "recurrence": 30
+      },
+      "digits": 16,
+      "maxima": {
+        "complex": "2.132426502e-16",
+        "integer": "4.255771462e-17",
+        "magnitude": "3.583385041e-16",
+        "near_zero_absolute": "7.860382626e-35",
+        "phase_conditioned": "4.705849735e-16",
+        "real_variant": "1.000248797e-16",
+        "recurrence": "2.135256704e-16"
+      },
+      "tolerance": "1.0e-9"
+    },
+    {
+      "comparisons": {
+        "complex": 30,
+        "integer": 55,
+        "magnitude": 30,
+        "near_zero_absolute": 5,
+        "phase_conditioned": 25,
+        "real_variant": 5,
+        "recurrence": 30
+      },
+      "digits": 34,
+      "maxima": {
+        "complex": "4.012254903e-34",
+        "integer": "0.0",
+        "magnitude": "4.284275446e-34",
+        "near_zero_absolute": "2.004488771e-53",
+        "phase_conditioned": "4.629130208e-34",
+        "real_variant": "4.062924837e-35",
+        "recurrence": "2.135453948e-34"
+      },
+      "tolerance": "1.0e-27"
+    },
+    {
+      "comparisons": {
+        "complex": 30,
+        "integer": 55,
+        "magnitude": 30,
+        "near_zero_absolute": 5,
+        "phase_conditioned": 30,
+        "real_variant": 5,
+        "recurrence": 30
+      },
+      "digits": 64,
+      "maxima": {
+        "complex": "3.392496872e-64",
+        "integer": "0.0",
+        "magnitude": "3.217868662e-64",
+        "near_zero_absolute": "1.133717636e-82",
+        "phase_conditioned": "4.920099021e-64",
+        "real_variant": "2.810649847e-64",
+        "recurrence": "2.857654168e-64"
+      },
+      "tolerance": "1.0e-57"
+    },
+    {
+      "comparisons": {
+        "complex": 30,
+        "integer": 55,
+        "magnitude": 30,
+        "near_zero_absolute": 5,
+        "phase_conditioned": 30,
+        "real_variant": 5,
+        "recurrence": 30
+      },
+      "digits": 80,
+      "maxima": {
+        "complex": "4.380718886e-80",
+        "integer": "0.0",
+        "magnitude": "4.187547031e-80",
+        "near_zero_absolute": "2.124185248e-98",
+        "phase_conditioned": "3.380043206e-80",
+        "real_variant": "1.977966236e-80",
+        "recurrence": "3.475874506e-80"
+      },
+      "tolerance": "1.0e-73"
+    }
+  ],
+  "protocol": {
+    "branches": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "criterion": "absolute near zero, relative above unit magnitude, phase conditioned by magnitude; tolerance 10^-(digits-7)",
+    "digits": [
+      16,
+      34,
+      64,
+      80
+    ],
+    "id": "C06.v1",
+    "integers": [
+      -100,
+      -21,
+      -10,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      11,
+      100
+    ],
+    "oracle_digits": 115,
+    "points": [
+      [
+        "0.5",
+        "0"
+      ],
+      [
+        "-1.5",
+        "0.25"
+      ],
+      [
+        "0",
+        "0.75"
+      ],
+      [
+        "-8",
+        "-3"
+      ],
+      [
+        "16.25",
+        "2.5"
+      ],
+      [
+        "0.00000000000000000000000000000001",
+        "0"
+      ]
+    ]
+  },
+  "slices": {
+    "diagonal": [
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.9998220855726891342483453357662308",
+        "coordinate": "-2",
+        "digits": 34,
+        "direction": "diagonal",
+        "imag": "-514.6142240015772904024243876897772",
+        "magnitude": "627.0237946664196590059330354023324",
+        "phase": "-2.178913470232665475129371109395339",
+        "real": "-358.2332194718000105969481250450478",
+        "status": "ok"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.8395424670292296404303405428057648",
+        "coordinate": "-0.5",
+        "digits": 34,
+        "direction": "diagonal",
+        "imag": "2.573903369802665170854242802389199",
+        "magnitude": "2.592580432734602701549002771481749",
+        "phase": "1.690902197923614171365301550642849",
+        "real": "-0.3106360299720952631827031030034758",
+        "status": "ok"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0E+103",
+        "coordinate": "0",
+        "digits": 34,
+        "direction": "diagonal",
+        "imag": "0E+51",
+        "magnitude": "0E+51",
+        "phase": null,
+        "real": "0E+51",
+        "status": "cancellation"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.8395424670292296404303405428057648",
+        "coordinate": "0.5",
+        "digits": 34,
+        "direction": "diagonal",
+        "imag": "0.06457488630988174187849017517443839",
+        "magnitude": "0.5389445220121441907739425781341258",
+        "phase": "0.1201058711287175521339798590030976",
+        "real": "0.5350619420823764977945708834014559",
+        "status": "ok"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.9998220855726891342483453357662308",
+        "coordinate": "2",
+        "digits": 34,
+        "direction": "diagonal",
+        "imag": "0.9610125922452923578364842231411998",
+        "magnitude": "1.170931027957767795011540059750568",
+        "phase": "0.9626791833571277633332722738841636",
+        "real": "0.6689800219589657016183517075486731",
+        "status": "ok"
+      }
+    ],
+    "imaginary": [
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.9987838045922721185130710908637645",
+        "coordinate": "-2",
+        "digits": 34,
+        "direction": "imaginary",
+        "imag": "-196.8785758279715068971216797506270",
+        "magnitude": "239.6345648830264978477343468074246",
+        "phase": "-2.177418522246780131850344811461459",
+        "real": "-136.6146078083420399845811048943495",
+        "status": "ok"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.6800208848406682245870477980119760",
+        "coordinate": "-0.5",
+        "digits": 34,
+        "direction": "imaginary",
+        "imag": "-0.6192053313169431900901122308691651",
+        "magnitude": "1.767050916926392291281753426640733",
+        "phase": "-2.783575963791533350860279684890865",
+        "real": "-1.655008670877309441195166827062572",
+        "status": "ok"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0E+103",
+        "coordinate": "0",
+        "digits": 34,
+        "direction": "imaginary",
+        "imag": "0E+51",
+        "magnitude": "0E+51",
+        "phase": null,
+        "real": "0E+51",
+        "status": "cancellation"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.6800208848406682245870477980119760",
+        "coordinate": "0.5",
+        "digits": 34,
+        "direction": "imaginary",
+        "imag": "0.1287201419482993157672009142246927",
+        "magnitude": "0.3673337960008838048420686840605447",
+        "phase": "0.3580166897982598876023636983886383",
+        "real": "0.3440425013588126347151336001710265",
+        "status": "ok"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.9987838045922721185130710908637645",
+        "coordinate": "2",
+        "digits": 34,
+        "direction": "imaginary",
+        "imag": "0.3676594654589655265173005707782219",
+        "magnitude": "0.4475038264568142901741725191506745",
+        "phase": "0.9641741313430131066122985718180438",
+        "real": "0.2551199563968257979469939279753962",
+        "status": "ok"
+      }
+    ],
+    "real": [
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.7453559924999298988030578895770921",
+        "coordinate": "-2",
+        "digits": 34,
+        "direction": "real",
+        "imag": "0E+51",
+        "magnitude": "1",
+        "phase": "3.141592653589793238462643383279503",
+        "real": "-1",
+        "status": "ok"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.7265425280053608858954667574806187",
+        "coordinate": "-0.5",
+        "digits": 34,
+        "direction": "real",
+        "imag": "0.5688644810057831072783079266846819",
+        "magnitude": "0.6687403049764220240032330732586479",
+        "phase": "1.017221967897851367722788961550483",
+        "real": "0.3515775842541429284870572675264048",
+        "status": "ok"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0E+103",
+        "coordinate": "0",
+        "digits": 34,
+        "direction": "real",
+        "imag": "0E+51",
+        "magnitude": "0E+51",
+        "phase": null,
+        "real": "0E+51",
+        "status": "cancellation"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.7265425280053608858954667574806187",
+        "coordinate": "0.5",
+        "digits": 34,
+        "direction": "real",
+        "imag": "-0.3515775842541429284870572675264048",
+        "magnitude": "0.6687403049764220240032330732586479",
+        "phase": "-0.5535743588970452515085327300892685",
+        "real": "0.5688644810057831072783079266846819",
+        "status": "ok"
+      },
+      {
+        "branch": 0,
+        "cancellation_ratio": "0.7453559924999298988030578895770921",
+        "coordinate": "2",
+        "digits": 34,
+        "direction": "real",
+        "imag": "0E+51",
+        "magnitude": "1",
+        "phase": "0E+51",
+        "real": "1",
+        "status": "ok"
+      }
+    ]
+  },
+  "spectrum": {
+    "branch": 0,
+    "digits": 34,
+    "modes": [
+      {
+        "imaginary_log_growth": "0",
+        "real_log_growth": "0.4812118250596034474977589134243684",
+        "real_step_magnitude": "1.618033988749894848204586834365638",
+        "root": "1.618033988749894848204586834365638"
+      },
+      {
+        "imaginary_log_growth": "-3.141592653589793238462643383279503",
+        "real_log_growth": "-0.4812118250596034474977589134243684",
+        "real_step_magnitude": "0.6180339887498948482045868343656382",
+        "root": "-0.6180339887498948482045868343656382"
+      }
+    ]
+  }
+}
