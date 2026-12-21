@@ -106,7 +106,7 @@
       "prerequisite": "R08",
       "tests": [],
       "gate": "Controlling directive §5 R09",
-      "state": "LOCAL_CANDIDATE"
+      "state": "MERGED"
     },
     {
       "rung": "R10",
@@ -115,7 +115,7 @@
         "C09"
       ],
       "gate": "Controlling directive §5 R10",
-      "state": "PLANNED"
+      "state": "LOCAL_CANDIDATE"
     }
   ],
   "experiment_register": {
