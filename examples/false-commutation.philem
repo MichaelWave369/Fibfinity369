@@ -1,0 +1,19 @@
+{
+  "schema": "philemma.source.v1",
+  "module": "FalseCommutation",
+  "variables": [
+    "u",
+    "v"
+  ],
+  "lemmas": [
+    {
+      "id": "false_commutation",
+      "assumptions": [],
+      "claim": [
+        "u+2*v",
+        "u"
+      ],
+      "depends_on": []
+    }
+  ]
+}

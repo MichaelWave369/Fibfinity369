@@ -1,0 +1,140 @@
+{
+  "authority": "none",
+  "dependencies": {
+    "CoreEvidence.F01": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CoreEvidence.F07": [],
+    "CoreEvidence.F10_noncommute": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CoreEvidence.F10_reverse": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FibInfinityProofs.signedBasisOne": [
+      "Quot.sound",
+      "propext"
+    ],
+    "FibInfinityProofs.signedBasisZero": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Fibfinity.F06_fibonacci": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Fibfinity.Rationalizable.F09_rational": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Fibfinity.Rationalizable.F09_rational_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FibfinityMathlib.F08_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FibfinityMathlib.F08_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FibfinityMathlib.F08_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentAxes.axisScope": [
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentRationalKernel.exactFibers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentRationalKernel.hasLeftInverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentRationalKernel.uniqueReadings": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentScopeChallenge.addition": [
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentScopeChallenge.cassini": [
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentScopeChallenge.intAction": [
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentScopeChallenge.inverseBoth": [
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentScopeChallenge.matrixOrder": [
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentScopeChallenge.observations": [],
+    "IndependentScopeChallenge.recurrence": [
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentScopeChallenge.reverseFixture": [
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentScopeChallenge.testedInverses": [
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentSeed.allRationalSeeds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentSeed.coefficientFormula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentSeed.squareFour": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Signed.F02": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Signed.F03": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Signed.F04": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Signed.F05": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "log_sha256": "1ad57b359ca8a0df009ff708de695d6b987d7dfbf32b1098a39e17e0a2b62713",
+  "toolchain": "Lean v4.19.0"
+}

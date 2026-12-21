@@ -1,0 +1,19 @@
+{
+  "schema": "philemma.source.v1",
+  "module": "Unsupported",
+  "variables": [
+    "u",
+    "v"
+  ],
+  "lemmas": [
+    {
+      "id": "unsupported",
+      "assumptions": [],
+      "claim": [
+        "u**(-1)",
+        "v"
+      ],
+      "depends_on": []
+    }
+  ]
+}

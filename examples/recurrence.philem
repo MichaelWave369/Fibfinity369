@@ -1,0 +1,82 @@
+{
+  "schema": "philemma.source.v1",
+  "module": "FibfinityCorePolynomial",
+  "variables": [
+    "u",
+    "v"
+  ],
+  "lemmas": [
+    {
+      "id": "reverse_after_forward_first",
+      "assumptions": [],
+      "claim": [
+        "u",
+        "u"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "reverse_after_forward_second",
+      "assumptions": [],
+      "claim": [
+        "(u+v)-u",
+        "v"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "forward_after_reverse_first",
+      "assumptions": [],
+      "claim": [
+        "v+(u-v)",
+        "u"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "forward_after_reverse_second",
+      "assumptions": [],
+      "claim": [
+        "v",
+        "v"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "quadratic_first",
+      "assumptions": [],
+      "claim": [
+        "(u+v)+u",
+        "(u+v)+u"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "quadratic_second",
+      "assumptions": [],
+      "claim": [
+        "u+v",
+        "u+v"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "difference_first",
+      "assumptions": [],
+      "claim": [
+        "(u+v+v)-u",
+        "2*v"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "difference_second",
+      "assumptions": [],
+      "claim": [
+        "v-(u+u+v)",
+        "-2*u"
+      ],
+      "depends_on": []
+    }
+  ]
+}

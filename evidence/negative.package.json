@@ -1,0 +1,50 @@
+{
+  "compiler": "0.1.0",
+  "domain": "rational-polynomial-equalities",
+  "package_sha256": "f44305f4ecd0e1b4b3d5b95c9936bb1b2c26f6e0acc601e9ce8be2226052be29",
+  "receipts": [
+    {
+      "assumptions": [],
+      "blocked_by": [],
+      "certificate": null,
+      "claim": [
+        [
+          [
+            0,
+            1
+          ],
+          "2"
+        ]
+      ],
+      "dependencies": [],
+      "id": "false_commutation",
+      "statement_sha256": "54c27c0243767106994b891ae9df3864b11e4b2088147a2fa86a4ffefd090810",
+      "status": "refuted",
+      "witness": {
+        "u": "0",
+        "v": "1"
+      }
+    }
+  ],
+  "schema": "philemma.package.v1",
+  "source": {
+    "lemmas": [
+      {
+        "assumptions": [],
+        "claim": [
+          "u+2*v",
+          "u"
+        ],
+        "depends_on": [],
+        "id": "false_commutation"
+      }
+    ],
+    "module": "FalseCommutation",
+    "schema": "philemma.source.v1",
+    "variables": [
+      "u",
+      "v"
+    ]
+  },
+  "source_sha256": "6a7f102b33b004c12ebf7e62698a63776e2bb0557c4109cce4fd3b9544143a19"
+}
