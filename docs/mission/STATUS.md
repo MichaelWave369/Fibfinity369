@@ -3,3 +3,5 @@
 Target MIT-only main began at 2d465e5027e32da077b795a991fcec236f898f74. No open PRs, rulesets, protected main, or hosted run observed before work. CI is a procedural gate. The directive SHA-256 is 322510b52110a290e7861dbd7a5af7a7b60ba90a9761df0ae67aa1eb0fd33f01. R00 establishes offline entry and baseline validation. Each rung requires exact-head branch and PR verification and a healthy preceding main. R08 additionally requires independently verified Lean proofs at their full stated scope. Source merges are not release authority.
 
 R00 initial local gate: Python passed; whitespace audit detected existing hard breaks in the verbatim directive. Narrow Git attribute retains the exact owner-supplied bytes while preserving standard whitespace checks on all implementation files.
+
+- R00 [PR #1](https://github.com/MichaelWave369/Fibfinity369/pull/1), candidate `45fb85b8d978e5a91d9c6bbe3692d0f42276f5fd`, merged `82d9ff385dfcaf480d60952ab3ba511da3e942fa`, 3 local Python tests, [exact-head Linux/Windows PR CI](https://github.com/MichaelWave369/Fibfinity369/actions/runs/50704170666). Scope/data preflight only; no proof promoted.

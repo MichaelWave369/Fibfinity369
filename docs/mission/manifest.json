@@ -9,7 +9,7 @@
       "prerequisite": null,
       "tests": [],
       "gate": "Controlling directive §5 R00",
-      "state": "LOCAL_CANDIDATE"
+      "state": "MERGED"
     },
     {
       "rung": "R01",
@@ -22,7 +22,7 @@
         "A05"
       ],
       "gate": "Controlling directive §5 R01",
-      "state": "PLANNED"
+      "state": "LOCAL_CANDIDATE"
     },
     {
       "rung": "R02",
