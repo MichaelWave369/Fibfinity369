@@ -1,0 +1,3 @@
+# Factored directions
+
+A 2^d state uses the most significant bit for axis 0. Each axis acts on independent pairs by Q or its integer inverse. The signed path receipt lists the chronological inverse and displacement. Factor-order permutation is independently tested, as is a direct matrix-entry oracle for d≤3. Reordering disjoint contractions preserves state; applying Q twice is applying Q+I on each pair. Reordering the basis alone puts T_i into 2^(d−1) Q blocks, so det(T_i)=det(Q)^(2^(d−1)), negative only in d=1. This is a written argument; universal formal verification stays at R08. The small timing harness alternates equivalent operations and reports medians and ranges instead of universal speedups.
