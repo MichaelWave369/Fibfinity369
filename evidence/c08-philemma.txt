@@ -1,0 +1,11 @@
+----------------------------------------------------------------------
+Ran 20 tests in 0.034s
+
+OK
+{"counts": {"verified": 8}, "package_sha256": "b7a7e4ae740de61d29eac944b67a18901f80709a339ff687029ccecc3959d452", "replay": "valid"}
+{"counts": {"verified": 8}, "package_sha256": "b7a7e4ae740de61d29eac944b67a18901f80709a339ff687029ccecc3959d452", "replay": "valid"}
+{"counts": {"refuted": 1}, "package_sha256": "f44305f4ecd0e1b4b3d5b95c9936bb1b2c26f6e0acc601e9ce8be2226052be29", "replay": "valid"}
+{"counts": {"refuted": 1}, "package_sha256": "f44305f4ecd0e1b4b3d5b95c9936bb1b2c26f6e0acc601e9ce8be2226052be29", "replay": "valid"}
+PhiLemma error: exponents must be bounded nonnegative integer literals
+PhiLemma error: expected source mismatch
+EXIT_CODES 0 0 2 2 1 1

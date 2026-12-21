@@ -1,0 +1,13 @@
+import ScopeExtended
+import CoreEvidence
+
+namespace IncorrectScope
+open IndependentAxes Fibfinity
+-- Same-axis arbitrary transformations need not commute.
+example : apply2 (0 : Fin 1) Q (apply2 0 R base) (fun _ => true) =
+    apply2 (0 : Fin 1) R (apply2 0 Q base) (fun _ => true) := by decide
+-- A projection can agree without the underlying vectors agreeing.
+example : ((2,3) : Int × Int) = (9,3) := by decide
+-- Sharing only the index-0 seed does not force any other value.
+example : signed 0 1 1 = signed 0 2 1 := by decide
+end IncorrectScope

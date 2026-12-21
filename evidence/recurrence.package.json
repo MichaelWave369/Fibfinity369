@@ -1,0 +1,179 @@
+{
+  "compiler": "0.1.0",
+  "domain": "rational-polynomial-equalities",
+  "package_sha256": "b7a7e4ae740de61d29eac944b67a18901f80709a339ff687029ccecc3959d452",
+  "receipts": [
+    {
+      "assumptions": [],
+      "blocked_by": [],
+      "certificate": [],
+      "claim": [],
+      "dependencies": [],
+      "id": "reverse_after_forward_first",
+      "statement_sha256": "83d680dbbfe143c072a64eedb6438bcf35d043449eb4fabe729b1bd56c33b91b",
+      "status": "verified",
+      "witness": null
+    },
+    {
+      "assumptions": [],
+      "blocked_by": [],
+      "certificate": [],
+      "claim": [],
+      "dependencies": [],
+      "id": "reverse_after_forward_second",
+      "statement_sha256": "fd1b83f39483e3c0ab7d09704af00272665277e6a0b9bbc713def3cc895bfa91",
+      "status": "verified",
+      "witness": null
+    },
+    {
+      "assumptions": [],
+      "blocked_by": [],
+      "certificate": [],
+      "claim": [],
+      "dependencies": [],
+      "id": "forward_after_reverse_first",
+      "statement_sha256": "0e4daa775e5179b17d177308ea91f0cd66838b062a68ea27756b020f86f06254",
+      "status": "verified",
+      "witness": null
+    },
+    {
+      "assumptions": [],
+      "blocked_by": [],
+      "certificate": [],
+      "claim": [],
+      "dependencies": [],
+      "id": "forward_after_reverse_second",
+      "statement_sha256": "4de9c22a907d955b9bbadaec9d6dcf9c8ce2df604fa28e75bca6f4a380678547",
+      "status": "verified",
+      "witness": null
+    },
+    {
+      "assumptions": [],
+      "blocked_by": [],
+      "certificate": [],
+      "claim": [],
+      "dependencies": [],
+      "id": "quadratic_first",
+      "statement_sha256": "75f6963d90b5aa4c7192d69ccc26463a7ca5b9445788dac0944b8b10496a4280",
+      "status": "verified",
+      "witness": null
+    },
+    {
+      "assumptions": [],
+      "blocked_by": [],
+      "certificate": [],
+      "claim": [],
+      "dependencies": [],
+      "id": "quadratic_second",
+      "statement_sha256": "2e9c0f15c76474192bc2c3fcbea32c0d5d864d7743030442c0b2eb1355a69d68",
+      "status": "verified",
+      "witness": null
+    },
+    {
+      "assumptions": [],
+      "blocked_by": [],
+      "certificate": [],
+      "claim": [],
+      "dependencies": [],
+      "id": "difference_first",
+      "statement_sha256": "523f37cbfe4bcbf386cf59b588822d00a2cf32101a4d94393e2b7a02e3028dbe",
+      "status": "verified",
+      "witness": null
+    },
+    {
+      "assumptions": [],
+      "blocked_by": [],
+      "certificate": [],
+      "claim": [],
+      "dependencies": [],
+      "id": "difference_second",
+      "statement_sha256": "44858c1dc0fea5ebb0a56ed32a4719ca3ac35c06651b47860b5520ef982abdd0",
+      "status": "verified",
+      "witness": null
+    }
+  ],
+  "schema": "philemma.package.v1",
+  "source": {
+    "lemmas": [
+      {
+        "assumptions": [],
+        "claim": [
+          "u",
+          "u"
+        ],
+        "depends_on": [],
+        "id": "reverse_after_forward_first"
+      },
+      {
+        "assumptions": [],
+        "claim": [
+          "(u+v)-u",
+          "v"
+        ],
+        "depends_on": [],
+        "id": "reverse_after_forward_second"
+      },
+      {
+        "assumptions": [],
+        "claim": [
+          "v+(u-v)",
+          "u"
+        ],
+        "depends_on": [],
+        "id": "forward_after_reverse_first"
+      },
+      {
+        "assumptions": [],
+        "claim": [
+          "v",
+          "v"
+        ],
+        "depends_on": [],
+        "id": "forward_after_reverse_second"
+      },
+      {
+        "assumptions": [],
+        "claim": [
+          "(u+v)+u",
+          "(u+v)+u"
+        ],
+        "depends_on": [],
+        "id": "quadratic_first"
+      },
+      {
+        "assumptions": [],
+        "claim": [
+          "u+v",
+          "u+v"
+        ],
+        "depends_on": [],
+        "id": "quadratic_second"
+      },
+      {
+        "assumptions": [],
+        "claim": [
+          "(u+v+v)-u",
+          "2*v"
+        ],
+        "depends_on": [],
+        "id": "difference_first"
+      },
+      {
+        "assumptions": [],
+        "claim": [
+          "v-(u+u+v)",
+          "-2*u"
+        ],
+        "depends_on": [],
+        "id": "difference_second"
+      }
+    ],
+    "module": "FibfinityCorePolynomial",
+    "schema": "philemma.source.v1",
+    "variables": [
+      "u",
+      "v"
+    ]
+  },
+  "source_sha256": "6de83797ed0ad280e8c8bd7bb94822b6e529cee8fb4d4a9da075443d755ccdee"
+}

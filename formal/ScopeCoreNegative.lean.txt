@@ -1,0 +1,13 @@
+import ScopeIndependent
+
+namespace IndependentIncorrectClaims
+-- These assertions intentionally must fail to elaborate.
+example (f : Int → (Int × Int) → (Int × Int)) (m n : Int) :
+    f m ∘ f n = f (m+n) :=
+  Signed.F03 m n
+example (x : Int × Int) :
+    IndependentScopeChallenge.replay [.q,.r,.qInv,.rInv] x = x :=
+  IndependentScopeChallenge.reverseFixture [.q,.r] x
+example (observe : α → β) (x y : α) (h : observe x = observe y) : x = y :=
+  (CoreEvidence.F07 observe).symm h
+end IndependentIncorrectClaims

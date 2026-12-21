@@ -1,0 +1,34 @@
+import FibInfinityProofs
+
+#print axioms CoreEvidence.F01
+#print axioms Signed.F02
+#print axioms Signed.F03
+#print axioms Signed.F04
+#print axioms Signed.F05
+#print axioms Fibfinity.F06_fibonacci
+#print axioms CoreEvidence.F07
+#print axioms FibfinityMathlib.F08_difference
+#print axioms FibfinityMathlib.F08_injective
+#print axioms FibfinityMathlib.F08_recovery
+#print axioms Fibfinity.Rationalizable.F09_rational
+#print axioms Fibfinity.Rationalizable.F09_rational_two
+#print axioms CoreEvidence.F10_noncommute
+#print axioms CoreEvidence.F10_reverse
+#print axioms FibInfinityProofs.signedBasisOne
+#print axioms FibInfinityProofs.signedBasisZero
+#print axioms IndependentScopeChallenge.inverseBoth
+#print axioms IndependentScopeChallenge.recurrence
+#print axioms IndependentScopeChallenge.intAction
+#print axioms IndependentScopeChallenge.testedInverses
+#print axioms IndependentScopeChallenge.cassini
+#print axioms IndependentScopeChallenge.addition
+#print axioms IndependentScopeChallenge.observations
+#print axioms IndependentScopeChallenge.matrixOrder
+#print axioms IndependentScopeChallenge.reverseFixture
+#print axioms IndependentAxes.axisScope
+#print axioms IndependentRationalKernel.exactFibers
+#print axioms IndependentRationalKernel.uniqueReadings
+#print axioms IndependentRationalKernel.hasLeftInverse
+#print axioms IndependentSeed.allRationalSeeds
+#print axioms IndependentSeed.coefficientFormula
+#print axioms IndependentSeed.squareFour
