@@ -80,7 +80,7 @@
         "C05"
       ],
       "gate": "Controlling directive §5 R06",
-      "state": "LOCAL_CANDIDATE"
+      "state": "MERGED"
     },
     {
       "rung": "R07",
@@ -89,7 +89,7 @@
         "C06"
       ],
       "gate": "Controlling directive §5 R07",
-      "state": "PLANNED"
+      "state": "LOCAL_CANDIDATE"
     },
     {
       "rung": "R08",
